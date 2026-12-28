@@ -1,5 +1,5 @@
 # Pattern: DP
-# Time: O(n) | Space: O(n)
+# Time: O(n * m * t) | Space: O(n) where n is length of the string, m the number of words in WordDict, and t the max length of any word in wordDict
 # Tripped up on: Bottom up, have cache
 
 class Solution:
